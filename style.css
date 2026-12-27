@@ -79,3 +79,11 @@ h1 {
 hr {
     color: #ffb7c5;
 }
+
+.credits{
+    position: fixed;
+    bottom: 0;
+    right: 14px;
+    direction: rtl;
+    font-size: 13px;
+}
