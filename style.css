@@ -1,44 +1,81 @@
 @import url('https://fonts.googleapis.com/css2?family=Calligraffitti&family=Pixelify+Sans:wght@400..700&display=swap');
 
-:root{
+:root {
     --text-glow: #ffb7c5;
-    --bg-color: linear-gradient(to bottom, #190052, #20006c);
+    --bg-color: #190052;
     --font-family: "Pixelify Sans", sans-serif;
+    --anchor-color: rgb(222, 49, 89);
+    --border-top: #2e0197;
 }
 
-body{
-    background: var(--bg-color) no-repeat;
-    color: #fff;
+html {
+    background-color: var(--bg-color);
     font-family: var(--font-family);
-    min-height: 100vh;
+    text-shadow: 0px 0px 4px var(--text-glow);
+    color: #fff;
     text-align: center;
     font-size: 30px;
-    text-shadow: 0px 0px 10px var(--text-glow);
-    overflow-y: hidden;
+    -webkit-text-stroke: 1px #5b5b5b66;
 }
 
-a{
-    color:rgb(222, 49, 89)
+a {
+    color: var(--anchor-color);
 }
 
-.desc{
+.desc {
     font-size: 16px;
 }
 
-footer{
+footer {
     position: fixed;
     bottom: 0;
+    left: 0;
     width: 100%;
     color: #fff;
     text-align: center;
     padding: 10px 0;
+    backdrop-filter: blur(5px);
+    background: #190052bd;
+    border: 1px solid black;
+    box-shadow: 0px 0px 0px 1px #ffb7c5;
 }
 
 img {
-  user-drag: none;
-  user-select: none;
-  -moz-user-select: none;
-  -webkit-user-drag: none;
-  -webkit-user-select: none;
-  -ms-user-select: none;
+    user-select: none;
+    -moz-user-select: none;
+    -webkit-user-drag: none;
+    -webkit-user-select: none;
+    -ms-user-select: none;
+}
+
+.meeeee:hover {
+    cursor: pointer;
+}
+
+.meeeee {
+    border: 1px solid black;
+    box-shadow: 0px 0px 0px 1px #fff;
+}
+
+a:hover {
+    font-weight: bold;
+}
+
+h1 {
+    color: #ffb7c5;
+}
+
+.imgWrapper {
+    width: 100px;
+    height: 100px;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+    box-shadow: 0px 0px 10px 3px #00000063;
+    padding: 0;
+    margin: 0;
+}
+
+hr {
+    color: #ffb7c5;
 }
