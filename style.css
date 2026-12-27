@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Calligraffitti&family=Pixelify+Sans:wght@400..700&display=swap');
+
+:root{
+    --text-glow: #ffb7c5;
+    --bg-color: linear-gradient(to bottom, #190052, #20006c);
+    --font-family: "Pixelify Sans", sans-serif;
+}
+
+body{
+    background: var(--bg-color) no-repeat;
+    color: #fff;
+    font-family: var(--font-family);
+    min-height: 100vh;
+    text-align: center;
+    font-size: 30px;
+    text-shadow: 0px 0px 10px var(--text-glow);
+    overflow-y: hidden;
+}
+
+a{
+    color:rgb(222, 49, 89)
+}
+
+.desc{
+    font-size: 16px;
+}
+
+footer{
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    color: #fff;
+    text-align: center;
+    padding: 10px 0;
+}
